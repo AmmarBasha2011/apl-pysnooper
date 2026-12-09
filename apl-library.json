@@ -1,20 +1,20 @@
 {
-  "name": "pysnooper",
-  "package": "PySnooper",
-  "version": "1.0.0",
-  "title": "مكتبة pysnooper — مكتبة pysnooper للغة APL للغة APL",
-  "description": "مكتبة pysnooper للغة APL. كلمات عربية للغة APL تلف حزمة pysnooper.",
-  "entry": "pysnooper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PySnooper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysnooper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysnooper"
+ "name": "pysnooper",
+ "package": "PySnooper",
+ "version": "1.0.0",
+ "title": "مكتبة pysnooper للغة APL",
+ "description": "مكتبة pysnooper للغة APL. كلمات عربية للغة APL تلف حزمة pysnooper.",
+ "entry": "pysnooper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PySnooper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysnooper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysnooper"
 }
